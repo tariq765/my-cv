@@ -45,71 +45,83 @@ export const cvData: CVData = {
     portfolio: "https://my-portfolio-iuvl.vercel.app",
     linkedin: "https://www.linkedin.com/in/tariq-asghar-229331364/",
   },
-  summary: "Passionate and motivated Full Stack Web Developer with hands-on experience in building modern web applications using Next.js, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL, Neon, Qdrant, MongoDB, and AI technologies. Currently pursuing advanced studies in Web Development, Artificial Intelligence, and Metaverse through the Governor Sindh IT Initiative. Skilled in developing responsive user interfaces, REST APIs, database integration, authentication systems, cloud deployment, and AI-powered applications. Seeking an opportunity to contribute to innovative software development projects while continuously expanding technical expertise.",
+  summary:
+    "Full-Stack & AI Developer building web applications and AI-powered tools with TypeScript, Next.js, Python, and FastAPI. Hands-on project experience includes REST API development, PostgreSQL and vector database integration, authentication, RAG chatbots, LLM integrations, and responsive user interfaces. Comfortable working across frontend and backend layers, connecting services, and deploying applications. Interested in remote opportunities involving business automation, AI assistants, customer-facing tools, and practical software integrations.",
   technicalSkills: [
     {
       category: "Frontend Development",
-      skills: ["HTML5", "CSS3", "Tailwind CSS", "TypeScript", "Next.js", "Responsive Web Design"],
+      skills: ["TypeScript", "Next.js", "React", "HTML5", "CSS3", "Tailwind CSS", "Responsive Web Design"],
     },
     {
       category: "Backend Development",
-      skills: ["Python", "FastAPI", "REST API Development", "Authentication & Authorization", "Server-Side Development"],
+      skills: ["Python", "FastAPI", "REST API Development", "Authentication & Authorization", "SQLModel"],
     },
     {
-      category: "Databases",
-      skills: ["PostgreSQL", "Neon (Serverless PostgreSQL)", "MongoDB", "Qdrant (Vector Database)", "Sanity CMS"],
+      category: "Databases & CMS",
+      skills: ["PostgreSQL", "Neon", "MongoDB", "Qdrant Vector Database", "Sanity CMS"],
+    },
+    {
+      category: "AI & Automation",
+      skills: ["RAG Chatbots", "LLM API Integration", "AI Assistants", "AI Agents", "Prompt Engineering", "Workflow Automation"],
     },
     {
       category: "Tools & Platforms",
-      skills: ["Git & GitHub", "Docker", "Postman", "VS Code", "Vercel", "Railway", "Render", "Hugging Face"],
-    },
-    {
-      category: "Artificial Intelligence",
-      skills: ["OpenAI API Integration", "Agentic AI SDK", "AI Application Development", "AI-Powered Assistants", "Prompt Engineering"],
+      skills: ["Git & GitHub", "Docker", "Postman", "VS Code", "Vercel", "Hugging Face", "Render"],
     },
   ],
   projects: [
     {
-      title: "Full Stack E-Commerce Website",
+      title: "AI Career Copilot",
       description: [
-        "Developed a complete e-commerce platform using Next.js, TypeScript, and Tailwind CSS.",
-        "Integrated product management through Sanity CMS.",
-        "Connected frontend with backend APIs and database systems.",
-        "Implemented user authentication and cloud deployment.",
-        "Optimized performance and responsive user experience.",
+        "Built an AI-powered career application with resume-to-job matching and a weighted relevance score.",
+        "Implemented skill-gap analysis, recruiter-focused resume bullet suggestions, and multi-tone cover letter generation.",
+        "Developed an interactive mock interview flow with feedback and a final readiness report.",
+        "Designed a full-stack architecture with a pluggable LLM provider layer and structured response validation.",
       ],
-      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Sanity CMS"],
+      technologies: ["Next.js", "TypeScript", "Python", "FastAPI", "Neon PostgreSQL", "LLM Integrations"],
+      link: "https://ai-career-copilot-five-sigma.vercel.app",
     },
     {
-      title: "Smart AI Task Assistant",
+      title: "Physical AI RAG Chatbot",
       description: [
-        "Built an AI-powered task assistant using Next.js and FastAPI.",
-        "Integrated AI SDK and OpenAI technologies.",
-        "Developed frontend and backend architecture.",
-        "Implemented intelligent task processing and automation features.",
+        "Built a retrieval-augmented chatbot for a Physical AI and humanoid robotics learning resource.",
+        "Developed a FastAPI backend using Qdrant vector search and FastEmbed embeddings.",
+        "Integrated a Groq-hosted language model to generate responses grounded in retrieved content.",
+        "Connected the chatbot backend with a Docusaurus-based educational frontend.",
       ],
-      technologies: ["Next.js", "FastAPI", "OpenAI SDK", "Tailwind CSS"],
+      technologies: ["Python", "FastAPI", "Qdrant", "FastEmbed", "Groq", "Docusaurus"],
+      link: "https://huggingface.co/spaces/Tariq761/physical-ai-rag-chatbot",
     },
     {
-      title: "Personal Portfolio Website",
+      title: "AI Lead Qualifier",
       description: [
-        "Designed and developed a professional portfolio website.",
-        "Showcased projects, technical skills, and achievements.",
-        "Built using Next.js, TypeScript, and Tailwind CSS.",
-        "Deployed on Vercel for global accessibility.",
+        "Developed an AI-powered lead qualification and receptionist-style application.",
+        "Focused on helping businesses handle initial enquiries and organize prospective customer information.",
+        "Built the application interface with a modern TypeScript and Next.js stack.",
       ],
-      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+      technologies: ["Next.js", "TypeScript", "AI Integration"],
+      link: "https://ai-lead-qualifier-liart.vercel.app",
+    },
+    {
+      title: "Full-Stack E-Commerce Website",
+      description: [
+        "Developed a responsive e-commerce application using Next.js and TypeScript.",
+        "Integrated Sanity CMS for structured product content and management.",
+        "Connected application features with backend APIs, authentication, and PostgreSQL data storage.",
+      ],
+      technologies: ["Next.js", "TypeScript", "FastAPI", "Sanity CMS", "Neon PostgreSQL"],
+      link: "https://duppyapi-ecommerce-website.vercel.app",
     },
   ],
   education: [
     {
       institution: "Governor Sindh IT Initiative",
       degree: "Web Development, Artificial Intelligence & Metaverse",
-      period: "(Currently Enrolled)",
+      period: "In Progress",
     },
     {
       institution: "Intermediate",
-      degree: "Completed in 2007",
+      degree: "Completed",
       period: "2007",
     },
   ],
@@ -124,5 +136,6 @@ export const cvData: CVData = {
     "Adaptability",
   ],
   languages: ["Urdu (Native)", "English (Intermediate)"],
-  careerObjective: "To secure a position as a Frontend Developer, Full Stack Developer, or Software Developer where I can apply my web development and AI skills to build innovative digital solutions, contribute to organizational success, and continue growing as a technology professional.",
+  careerObjective:
+    "Seeking a remote Full-Stack Developer or AI Application Developer opportunity where I can build reliable web products, integrate APIs and AI services, and deliver practical automation solutions for businesses.",
 };
