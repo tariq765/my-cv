@@ -58,7 +58,7 @@ export const Sidebar = () => {
         </motion.div>
         <div>
           <h1 className="text-2xl font-bold tracking-tight">{cvData.name}</h1>
-          <p className="text-indigo-400 font-medium">Full Stack Developer</p>
+          <p className="text-indigo-400 font-medium">Full-Stack & AI Developer</p>
         </div>
       </div>
 
