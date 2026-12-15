@@ -133,7 +133,12 @@ export const MainContent = () => {
                 <div className="absolute top-0 right-0 w-32 h-32 bg-indigo-50 rounded-full -mr-16 -mt-16 transition-transform group-hover:scale-110" />
                 <div className="relative">
                   <h3 className="text-xl font-bold text-slate-800 mb-3 group-hover:text-indigo-600 transition-colors">
-                    {project.title}
+                    {project.link ? (
+                      <a href={project.link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2">
+                        {project.title}
+                        <span aria-hidden="true" className="text-sm">↗</span>
+                      </a>
+                    ) : project.title}
                   </h3>
                   <ul className="list-disc list-inside text-slate-600 space-y-2 mb-4 text-sm leading-relaxed">
                     {project.description.map((desc, i) => (
